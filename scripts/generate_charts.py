@@ -15,6 +15,8 @@ import argparse
 import csv
 import json
 import os
+import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -24,7 +26,7 @@ OUTPUTS = REPO / "outputs"
 PROMPT = (
     "Generate a chart from the following description. Use only the information "
     "in the description. Do not use outside knowledge about the topic, the "
-    "dataset, or real-world events, even if you recognize them. Output only the "
+    "dataset, or real-world events, even if you recognize them. Output only one "
     "chart.\n"
     "Description: {Description}"
 )
@@ -34,7 +36,7 @@ def build_description(row, levels):
     return " ".join(row[level].strip() for level in levels)
 
 
-def generate_image(client, model, prompt, temperature):
+def generate_image(client, model, prompt, temperature, seed):
     from google.genai import types
 
     response = client.models.generate_content(
@@ -43,12 +45,25 @@ def generate_image(client, model, prompt, temperature):
         config=types.GenerateContentConfig(
             response_modalities=["IMAGE"],
             temperature=temperature,
+            seed=seed,
         ),
     )
-    parts = response.candidates[0].content.parts if response.candidates else []
+    candidate = response.candidates[0] if response.candidates else None
+    content = candidate.content if candidate else None
+    parts = (content.parts if content else None) or []
     images = [p.inline_data for p in parts if p.inline_data]
     text = " ".join(p.text for p in parts if p.text)
     return (images[0] if images else None), text, response
+
+
+def describe_failure(response):
+    """Why Gemini returned no content: block reason, finish reason, message."""
+    candidate = response.candidates[0] if response.candidates else None
+    return {
+        "finish_reason": str(candidate.finish_reason) if candidate else None,
+        "finish_message": getattr(candidate, "finish_message", None),
+        "prompt_feedback": str(response.prompt_feedback),
+    }
 
 
 def main():
@@ -60,6 +75,8 @@ def main():
     ap.add_argument("--temperature", type=float, default=0.0)
     ap.add_argument("--repeats", type=int, default=1,
                     help="samples per chart (files are <chart>_<n>.png)")
+    ap.add_argument("--max-attempts", type=int, default=3,
+                    help="tries per chart per run; each is logged in the .json")
     ap.add_argument("--dry-run", action="store_true",
                     help="print the prompts and exit without calling the API")
     args = ap.parse_args()
@@ -88,25 +105,40 @@ def main():
             if stem.with_suffix(".png").exists():
                 print(f"skip {stem.name} (exists)")
                 continue
-            try:
-                image, text, response = generate_image(
-                    client, args.model, prompt, args.temperature)
-            except Exception as e:
-                print(f"FAIL {stem.name}: {e}")
-                continue
-            meta = {
-                "chart": row["chart"], "model": args.model, "levels": args.levels,
-                "temperature": args.temperature, "prompt": prompt,
-                "response_text": text,
-                "finish_reason": str(response.candidates[0].finish_reason)
-                if response.candidates else None,
-            }
-            stem.with_suffix(".json").write_text(json.dumps(meta, indent=2))
-            if image is None:
-                print(f"NO IMAGE {stem.name}: {text[:100]!r}")
-                continue
-            stem.with_suffix(".png").write_bytes(image.data)
-            print(f"saved {stem.with_suffix('.png').relative_to(REPO)}")
+            json_path = stem.with_suffix(".json")
+            meta = (json.loads(json_path.read_text()) if json_path.exists()
+                    else {"chart": row["chart"], "model": args.model,
+                          "levels": args.levels, "temperature": args.temperature,
+                          "prompt": prompt, "status": None, "attempts": []})
+            # seeds continue from earlier runs so a re-run never repeats one
+            first = len(meta["attempts"])
+            for attempt in range(first, first + args.max_attempts):
+                record = {"attempt": attempt, "seed": attempt,
+                          "time": datetime.now(timezone.utc).isoformat()}
+                image = None
+                try:
+                    image, text, response = generate_image(
+                        client, args.model, prompt, args.temperature, attempt)
+                    record.update(response_text=text,
+                                  **describe_failure(response))
+                    record["outcome"] = "image" if image else "no_image"
+                except Exception as e:
+                    record.update(outcome="error", error=repr(e))
+                meta["attempts"].append(record)
+                meta["status"] = ("ok" if image else "failed")
+                meta["retries_needed"] = len(meta["attempts"]) - 1
+                json_path.write_text(json.dumps(meta, indent=2))
+                if image:
+                    stem.with_suffix(".png").write_bytes(image.data)
+                    print(f"saved {stem.with_suffix('.png').relative_to(REPO)} "
+                          f"(attempt {attempt})")
+                    break
+                print(f"{stem.name} attempt {attempt}: {record['outcome']} "
+                      f"{record.get('finish_reason') or record.get('error')}")
+                if record["outcome"] == "error":
+                    time.sleep(5 * (attempt - first + 1))
+            else:
+                print(f"GAVE UP {stem.name} after {args.max_attempts} attempts")
 
 
 if __name__ == "__main__":
