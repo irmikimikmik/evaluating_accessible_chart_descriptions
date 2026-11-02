@@ -1,0 +1,113 @@
+"""Regenerate charts from their descriptions with a Gemini image model.
+
+Each call is a single stateless request containing only the prompt below:
+no system prompt, no chat history, no project context.
+
+Usage:
+    export GEMINI_API_KEY=...
+    python scripts/generate_charts.py --dry-run
+    python scripts/generate_charts.py --model gemini-2.5-flash-image
+    python scripts/generate_charts.py --levels L1 L2          # ablation
+    python scripts/generate_charts.py --charts 1111 2231      # subset
+"""
+
+import argparse
+import csv
+import json
+import os
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+DESCRIPTIONS = REPO / "dataset/Bayir_Machado/derived/chart_descriptions.csv"
+OUTPUTS = REPO / "outputs"
+
+PROMPT = (
+    "Generate a chart from the following description. Use only the information "
+    "in the description. Do not use outside knowledge about the topic, the "
+    "dataset, or real-world events, even if you recognize them. Output only the "
+    "chart.\n"
+    "Description: {Description}"
+)
+
+
+def build_description(row, levels):
+    return " ".join(row[level].strip() for level in levels)
+
+
+def generate_image(client, model, prompt, temperature):
+    from google.genai import types
+
+    response = client.models.generate_content(
+        model=model,
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_modalities=["IMAGE"],
+            temperature=temperature,
+        ),
+    )
+    parts = response.candidates[0].content.parts if response.candidates else []
+    images = [p.inline_data for p in parts if p.inline_data]
+    text = " ".join(p.text for p in parts if p.text)
+    return (images[0] if images else None), text, response
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default="gemini-2.5-flash-image")
+    ap.add_argument("--levels", nargs="+", default=["L1", "L2", "L3", "L4"],
+                    choices=["L1", "L2", "L3", "L4"])
+    ap.add_argument("--charts", nargs="+", help="chart IDs; default all")
+    ap.add_argument("--temperature", type=float, default=0.0)
+    ap.add_argument("--repeats", type=int, default=1,
+                    help="samples per chart (files are <chart>_<n>.png)")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="print the prompts and exit without calling the API")
+    args = ap.parse_args()
+
+    with open(DESCRIPTIONS, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    if args.charts:
+        rows = [r for r in rows if r["chart"] in args.charts]
+
+    condition = "".join(args.levels)
+    out_dir = OUTPUTS / args.model / condition
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    client = None
+    if not args.dry_run:
+        from google import genai
+        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+
+    for row in rows:
+        prompt = PROMPT.format(Description=build_description(row, args.levels))
+        for n in range(args.repeats):
+            stem = out_dir / f"{row['chart']}_{n}"
+            if args.dry_run:
+                print(f"--- {stem.name} ---\n{prompt}\n")
+                continue
+            if stem.with_suffix(".png").exists():
+                print(f"skip {stem.name} (exists)")
+                continue
+            try:
+                image, text, response = generate_image(
+                    client, args.model, prompt, args.temperature)
+            except Exception as e:
+                print(f"FAIL {stem.name}: {e}")
+                continue
+            meta = {
+                "chart": row["chart"], "model": args.model, "levels": args.levels,
+                "temperature": args.temperature, "prompt": prompt,
+                "response_text": text,
+                "finish_reason": str(response.candidates[0].finish_reason)
+                if response.candidates else None,
+            }
+            stem.with_suffix(".json").write_text(json.dumps(meta, indent=2))
+            if image is None:
+                print(f"NO IMAGE {stem.name}: {text[:100]!r}")
+                continue
+            stem.with_suffix(".png").write_bytes(image.data)
+            print(f"saved {stem.with_suffix('.png').relative_to(REPO)}")
+
+
+if __name__ == "__main__":
+    main()
