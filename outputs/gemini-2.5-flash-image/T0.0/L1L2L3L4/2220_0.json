@@ -14,6 +14,9 @@
     {
       "attempt": 0,
       "seed": 0,
+      "modalities": [
+        "IMAGE"
+      ],
       "time": "2026-11-02T00:40:24.826744+00:00",
       "response_text": "",
       "finish_reason": "FinishReason.NO_IMAGE",
@@ -24,6 +27,9 @@
     {
       "attempt": 1,
       "seed": 1,
+      "modalities": [
+        "IMAGE"
+      ],
       "time": "2026-11-02T00:40:26.260920+00:00",
       "response_text": "",
       "finish_reason": "FinishReason.NO_IMAGE",
@@ -34,6 +40,9 @@
     {
       "attempt": 2,
       "seed": 2,
+      "modalities": [
+        "IMAGE"
+      ],
       "time": "2026-11-02T00:40:27.549159+00:00",
       "response_text": "",
       "finish_reason": "FinishReason.NO_IMAGE",

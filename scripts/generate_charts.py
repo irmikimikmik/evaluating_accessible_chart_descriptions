@@ -77,7 +77,7 @@ def main():
                     help="samples per chart (files are <chart>_<n>.png)")
     ap.add_argument("--max-attempts", type=int, default=3,
                     help="tries per chart per run; each is logged in the .json")
-    ap.add_argument("--text-from-attempt", type=int, default=2,
+    ap.add_argument("--text-from-attempt", type=int, default=3,
                     help="attempt number from which TEXT is also allowed in "
                          "the response (0 = first try)")
     ap.add_argument("--dry-run", action="store_true",

@@ -14,6 +14,9 @@
     {
       "attempt": 0,
       "seed": 0,
+      "modalities": [
+        "IMAGE"
+      ],
       "time": "2026-11-02T00:40:48.873340+00:00",
       "response_text": "",
       "finish_reason": "FinishReason.STOP",
