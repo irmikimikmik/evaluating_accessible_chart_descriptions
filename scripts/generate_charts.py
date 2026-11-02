@@ -36,14 +36,14 @@ def build_description(row, levels):
     return " ".join(row[level].strip() for level in levels)
 
 
-def generate_image(client, model, prompt, temperature, seed):
+def generate_image(client, model, prompt, temperature, seed, modalities):
     from google.genai import types
 
     response = client.models.generate_content(
         model=model,
         contents=prompt,
         config=types.GenerateContentConfig(
-            response_modalities=["IMAGE"],
+            response_modalities=modalities,
             temperature=temperature,
             seed=seed,
         ),
@@ -72,11 +72,14 @@ def main():
     ap.add_argument("--levels", nargs="+", default=["L1", "L2", "L3", "L4"],
                     choices=["L1", "L2", "L3", "L4"])
     ap.add_argument("--charts", nargs="+", help="chart IDs; default all")
-    ap.add_argument("--temperature", type=float, default=0.0)
+    ap.add_argument("--temperature", type=float, default=1.0)
     ap.add_argument("--repeats", type=int, default=1,
                     help="samples per chart (files are <chart>_<n>.png)")
     ap.add_argument("--max-attempts", type=int, default=3,
                     help="tries per chart per run; each is logged in the .json")
+    ap.add_argument("--text-from-attempt", type=int, default=2,
+                    help="attempt number from which TEXT is also allowed in "
+                         "the response (0 = first try)")
     ap.add_argument("--dry-run", action="store_true",
                     help="print the prompts and exit without calling the API")
     args = ap.parse_args()
@@ -87,7 +90,7 @@ def main():
         rows = [r for r in rows if r["chart"] in args.charts]
 
     condition = "".join(args.levels)
-    out_dir = OUTPUTS / args.model / condition
+    out_dir = OUTPUTS / args.model / f"T{args.temperature}" / condition
     out_dir.mkdir(parents=True, exist_ok=True)
 
     client = None
@@ -113,12 +116,18 @@ def main():
             # seeds continue from earlier runs so a re-run never repeats one
             first = len(meta["attempts"])
             for attempt in range(first, first + args.max_attempts):
+                # image-only at first; later attempts also allow text so the
+                # model can explain why it returns no image
+                modalities = (["TEXT", "IMAGE"]
+                              if attempt >= args.text_from_attempt else ["IMAGE"])
                 record = {"attempt": attempt, "seed": attempt,
+                          "modalities": modalities,
                           "time": datetime.now(timezone.utc).isoformat()}
                 image = None
                 try:
                     image, text, response = generate_image(
-                        client, args.model, prompt, args.temperature, attempt)
+                        client, args.model, prompt, args.temperature, attempt,
+                        modalities)
                     record.update(response_text=text,
                                   **describe_failure(response))
                     record["outcome"] = "image" if image else "no_image"
