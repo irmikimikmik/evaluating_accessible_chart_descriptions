@@ -1,0 +1,26 @@
+{
+  "chart": "2220",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a multi-line chart entitled \u201cBig Tech Stock Prices\u201d that plots the stock price of big tech corporations by year. The corporations include AAPL (Apple), AMZN (Amazon), GOOG (Google), IBM (IBM), and MSFT (Microsoft). The years are plotted on the horizontal x-axis from 2000 to 2010 with an increment of 2 years. The prices are plotted on the vertical y-axis from 0 to 800 with an increment of 200. Since mid-2004, GOOG had a steep increase in its stock price, and has the highest stock price since then. Beneath GOOG, AAPL has the second highest stock price since 2007, followed by AMZN, and then MSFT. MSFT has had the lowest stock price since around mid 2004, and there has been little change in its stock price over the years. In mid-2004, GOOG shares surged up, permanently exceeding the stock prices of the other four companies. GOOG took off from 2004 to 2008 and then took a big hit in 2008. All the other stock prices stay mostly steady for ten years, gradually rising, but nowhere close to as much as GOOG\u2019s dramatic rise. IBM has almost had the same value over the years, with a slight depression from 2002 to 2007 but still keeping it's value around 100. AAPL started very low, started growing in 2004, and after that it kept a pattern of fluctuating growth. AAPL\u2019s highest stock price was 215 in 2010, and its lowest was around 10 in 2003. AMZN started a bit bigger but went low over the course of 2000. Then, it started growing in 2003 and has since followed a fluctuating growth pattern like AAPL. AMZN\u2019s highest stock price was 120 at the end of 2019, and its lowest was around 0 in the middle of 2001. MSFT has had no particular growth or drop and has kept its price at around 10 from 2000 to 2010. From 2000 to 2004 the Google stock price did not exist at all, due to the fact that the company didn't exist yet. Then, Google stock prices surged somewhere around 2005, possibly due to the success of YouTube. It was also around that time when the Google search engine became dominant. All companies' stock prices dipped significantly in 2007 to 2008 due to the global financial crisis, but bounced back shortly afterwards. Apple stock prices started to rise after 2009, possibly related to the iPhone's growth in popularity. In general, the corporations that manufacture computer hardware have more stable stock prices over the years, while the corporations that produce new Internet applications have more unstable and fluctuating stock prices.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:44:50.333028+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

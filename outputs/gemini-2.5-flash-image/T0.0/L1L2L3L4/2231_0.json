@@ -1,0 +1,26 @@
+{
+  "chart": "2231",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 0.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a multi-line chart entitled \u201cUS ad spending forecast\u201d. The chart plots ad spending by year. Ad spending is plotted on the vertical y-axis from 0 to $100 billion. The Year is plotted on the horizontal x-axis from 2010 to 2019. Different media are encoded by different colors: TV (light blue), Print (dark blue), Mobile (light purple), and All digital (dark purple). The ad spending for TV has risen gradually from around 60 billion to 75 billion from 2010 to 2019. This was the smallest increase of the media types that increased. All Digital ad spending increased rapidly from 25 billion to around 90 billion in this time period. Initially, Mobile ad spending increased steadily, but from 2014 it increased rapidly until 2019. By contrast, Print ad spending has been steadily decreasing. TV ad spending has been only gradually increasing from 2010 to 2019. By far, ad spending in the All Digital category has increased most dramatically, from almost $0 in 2010 to around $95 billion in 2019. From the ad spending trends presented in this visualization, it can be concluded that Digital media (such as TV advertising and especially Mobile) has become much more popular in recent years, and is now taking over traditional Print media.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:39:44.617371+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

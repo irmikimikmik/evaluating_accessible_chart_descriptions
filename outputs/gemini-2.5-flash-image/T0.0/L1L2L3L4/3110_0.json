@@ -1,0 +1,26 @@
+{
+  "chart": "3110",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 0.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a scatter plot entitled \u201cOld Faithful Eruptions\u201d that plots Waiting Time Between Eruptions (Min) by Eruption Duration (Min). The Waiting Time Between Eruptions is plotted on the vertical y-axis from 50 to 90 with an increment of 10 minutes. The Eruption Duration is plotted on the horizontal x-axis from 1.5 to 5.0 with an increment of 0.5 minutes. Many Old Faithful eruptions last from 4.0 to 5.0 minutes and the waiting time between them is 70 to 90 minutes. Also, many eruptions last from 1.5 to 2.5 minutes and the waiting time between them is 50 to 60 minutes. Generally, the longer the waiting time between Old Faithful eruptions the longer that eruption will last. There are many very short eruptions with very short waiting time, and there are many very long eruptions with very long waiting time, but there are not many eruptions in-between (i.e., eruptions lasting around 3 minutes, with a waiting time of 70 minutes). Most eruptions either have a waiting time around 50 minutes or 80 minutes, and have a duration around 2.0 or 4.5 minutes, respectively. When Old Faithful eruptions have a short duration, it tends to be because the waiting time between them was short. This suggests that longer eruptions are due to a build-up of pressure in the geyser over time. Thus, the longer the waiting time between eruptions, the longer the eruption.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:40:40.525941+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

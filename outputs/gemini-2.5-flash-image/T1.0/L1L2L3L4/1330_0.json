@@ -1,0 +1,36 @@
+{
+  "chart": "1330",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is an illustrated bar chart entitled \u201cThe Influx of Opioid Pills and the Surge in Overdoses in West Virginia\u201d that plots the number of pills per person and the number of overdoses by Year. The Number of pills per person is plotted on the vertical y-axis from 0 to 90. The number of opioid overdoses is represented by each red pill equaling 10 opioid overdoses. The Year is plotted on the horizontal x-axis from 2006 to 2011. In West Virginia, there is a positive correlation between the number of opioid pills per person and the number of overdoses per year. 2009 was an exception to this trend. 2006 was the year with the lowest number of pills per person. 2009 and 2011 were the years with the highest number of pills per person. Although 2009 was a year with one of the highest number of pills per person, the number of opioid overdoses was the lowest. 2011 was the year with the highest number of opioid overdoses. On average, there has been a steady increase in both the number of opioid pills per person and the number of opioid overdoses in West Virginia. While there is a steadily increasing trend in opioid overdoses per year, there was a dip in 2009, which indicates fewer overdoses despite the number of opioid pills per person continuing to increase. Apart from the number of opioid pills per person, there are probably many other socioeconomic factors that need to be considered when looking into the number of opioid overdoses in West Virginia. For example, the number of opioid overdoses could be related to the fact that each year, people are becoming more stressed due to other societal factors, such as unemployment.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:45:08.092918+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    },
+    {
+      "attempt": 1,
+      "seed": 1,
+      "time": "2026-11-02T00:45:08.843251+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 1
+}

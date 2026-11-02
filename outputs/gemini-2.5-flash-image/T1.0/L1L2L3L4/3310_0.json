@@ -1,0 +1,36 @@
+{
+  "chart": "3310",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a scatter plot entitled \u201cBorn in 2016: Life Expectancy Gap by Gender and Income\u201d that plots Women Life Expectancy at Birth (Years) by Men Life Expectancy at Birth (Years). The Women Life Expectancy at Birth is plotted on the vertical y-axis from 40 to 90 years. The Men Life Expectancy at Birth is plotted on the horizontal x-axis from 40 to 90 years. High Income Countries are plotted in dark green. Low Income Countries are plotted in light green. A 45 degree line from the origin represents Equal Life Expectancy between women and men. In low income countries, men have an average life expectancy about 60 years, and women have an average life expectancy of about 65 years. In high income countries, the average life expectancy is about 77 years for men and 82 years for women. Overall, women have a slightly higher life expectancy than men. Women live around 5 to 10 years longer than men. Lower income countries have lower life expectancy than in high income countries. The low income countries are more scattered than the high income countries. There is a visible gap between high and low income countries, indicated by the Income-Age Divide line. People living in low-income countries tend to have a lower life expectancy than the people living in high-income countries. This is likely due to many societal factors, including access to healthcare, food, other resources, and overall quality of life. People who live in lower income countries are more likely to experience deprivation and poverty. They are more likely to have poor working and living conditions and can develop related health problems.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:44:34.950725+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    },
+    {
+      "attempt": 1,
+      "seed": 1,
+      "time": "2026-11-02T00:44:35.541586+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 1
+}

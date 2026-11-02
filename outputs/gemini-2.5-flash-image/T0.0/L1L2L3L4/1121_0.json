@@ -1,0 +1,26 @@
+{
+  "chart": "1121",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 0.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a horizontal bar chart entitled \"China leads in government support for innovation\" that plots by Country the percentage agreement with the following statement: \"Government drives most innovation\". Country is plotted on the vertical y-axis. The percentage agreement is plotted on the horizontal x-axis. China has the highest agreement (35%) while Germany has the lowest (2%). At 6%, the USA has less agreement than China. Agreement in South Korea (27%) is second only to China. China is the country that has the highest agreement with the statement \u201cGovernment drives most innovation.\u201d But this is still pretty low: only 35% of people in China agree with the statement). And there is a very sharp drop-off in agreement for the statement between China (the highest agreement) and Germany (the lowest agreement at 2%). In Asian countries, more people agree that their government drives innovation, although it is still a relatively small percentage for some (between 10 and 35% agreement). Countries in areas of the world other than Asia more strongly disagree that their government drives innovation (between 2 and 8% agreement). European countries seem to have the least agreement with the statement that their government drives innovation. Germans disagree with this statement the most (only 2% of Germans agree).",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:40:28.905516+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

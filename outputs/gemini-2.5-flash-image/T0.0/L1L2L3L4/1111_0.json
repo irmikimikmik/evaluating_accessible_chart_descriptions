@@ -1,0 +1,26 @@
+{
+  "chart": "1111",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 0.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a horizontal bar chart entitled \u201cAdolescent pregnancy by geographic location, in percent, 2006/2007\u201d. Geographic location is plotted on the vertical y-axis for the locations Rural, Urban, and Total. The percent of women aged 15-19 who have begun childbearing is plotted on the horizontal x-axis for Rural, Urban, and Total. The percentage of pregnant adolescents is higher in Rural locations than in Urban ones. Rural women have the highest rate of pregnancy at 17.9%. Urban women have the lowest rate of pregnancy at 11.8%. The Total rate of pregnancy is 15.4%. The percentage of adolescents who have begun childbearing in Rural locations corresponds to almost one fifth. The percentage of adolescents who have begun childbearing in Urban locations corresponds to almost one eighth. The percentage of women childbearing in Rural areas is higher than average. The percentage of women childbearing in Urban areas is lower than average. There are more cases of adolescent pregnancy in Rural areas possibly because there is less attention to unwanted pregnancy in those areas, and because people might be less informed about how to avoid pregnancy. This could be a reflection of the lack of education or entertainment available in Rural areas. The 17.9% Rural pregnancy rate of 15-19 year olds is shockingly high.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:39:39.087530+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

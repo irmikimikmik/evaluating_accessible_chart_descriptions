@@ -1,0 +1,46 @@
+{
+  "chart": "3130",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: A scatter plot entitled \u201cGun ownership vs. gun deaths, by state\u201d that plots Gun Deaths Per 100,000 by Gun Ownership (% of Households). The Gun Deaths Per 100,000 is plotted on the vertical y-axis from 0 to 20. The Gun Ownership (by % of Households) is plotted on the horizontal x-axis from 0 to 70. Each data point represents a US state and is labeled with the name of the state. There is a positive correlation between the percent of households that have guns and gun related deaths. The state with the highest gun ownership and corresponding gun deaths is Wyoming. The state with the lowest gun ownership and gun deaths is Hawaii. The most gun deaths per 100,000 people occurred in Louisiana and Wyoming, but Louisiana has 50% household gun ownership and Wyoming has 70% household gun ownership. The visual trend suggests that higher rates of gun ownership by household lead to more gun deaths. However, there are some exceptions to this trend, such as South Dakota, where 60% of households own guns, but there are only around 9 deaths per 100,000 people. Most states are clustered in the center of the x-axis (which plots gun ownership as percent of households) with an estimated 40% of households owning guns. Apart from Hawaii, the states with the lowest gun ownership (and lowest gun deaths) are geographically on the East Coast of the United States. The states with the highest gun ownership (and highest gun deaths) are geographically in the center of the United States. This geographic difference corresponds to the areas of the country that are more liberal and more conservative, respectively.",
+  "status": "failed",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:44:32.738444+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    },
+    {
+      "attempt": 1,
+      "seed": 1,
+      "time": "2026-11-02T00:44:33.484826+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    },
+    {
+      "attempt": 2,
+      "seed": 2,
+      "time": "2026-11-02T00:44:34.457112+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    }
+  ],
+  "retries_needed": 2
+}

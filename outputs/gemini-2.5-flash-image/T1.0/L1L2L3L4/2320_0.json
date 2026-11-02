@@ -1,0 +1,46 @@
+{
+  "chart": "2320",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a multi-line chart entitled \u201cUK consumer price index inflation, annual\u201d which shows the percent consumer price index inflation by year. The percent inflation is plotted on the vertical y-axis from 0 to 6%. The year is plotted on the horizontal x-axis from 2006 to 2015. The purple line represents \u201cOverall\u201d inflation rate for all goods. The blue line represents the inflation rate for goods \u201cExcluding food, energy, alcohol, and tobacco.\u201d The \u201cOverall\u201d inflation rate reaches its highest point at the end of both 2008 and 2011. The inflation rate \u201cExcluding food, energy, alcohol and tobacco\u201d reached its highest point in mid 2011. The \u201cOverall\u201d inflation rate reached its lowest point in 2015. The inflation rate \u201cExcluding food, energy, alcohol and tobacco\u201d reached its lowest point in 2015. The \u201cOverall\u201d inflation rate and the inflation rate excluding food, energy, alcohol, and tobacco have remained fairly consistent over time. However, the \u201cOverall\u201d inflation rate greatly exceeds the \u201cExcluded\u201d rate in 2008 to 2009, suggesting that the inflation for food, energy, alcohol, and tobacco increased significantly during these years. The global economic recession of 2008 likely explains the inflation spike due to food, energy, alcohol, and tobacco. These goods are either a necessity or forms of escapism that can be habit forming. Thus, inflation can remain relatively stable because people will still buy these goods because they are addicted to them, or need them in order to survive or cope with hardships.",
+  "status": "failed",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:44:48.099986+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    },
+    {
+      "attempt": 1,
+      "seed": 1,
+      "time": "2026-11-02T00:44:49.001109+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    },
+    {
+      "attempt": 2,
+      "seed": 2,
+      "time": "2026-11-02T00:44:49.700347+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    }
+  ],
+  "retries_needed": 2
+}

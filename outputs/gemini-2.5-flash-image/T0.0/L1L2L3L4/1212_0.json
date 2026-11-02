@@ -1,0 +1,26 @@
+{
+  "chart": "1212",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 0.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a vertical bar chart entitled \u201cPercent births delivered by C-Section by income in 2006/2007\u201d. The percent of births delivered by C-section is plotted on the vertical y-axis from 0 to 25. The income categories are plotted on the horizontal x-axis for the following categories: Poorest, Poorer, Middle, Richer, and Richest. The Richest have the highest percent of births by C-section (31.7%). The Poorest have the lowest percent of births by C-section (4.1%). The Richest are almost twice as likely to have a baby delivered by C-section than the Richer and 3x more likely than the Middle. Overall, the richer you are the more likely you are to have a baby delivered by C-section in 2006/2007. There is an exponential rise in babies delivered by C-section as you move up the income ladder in 2006/2007. There is a discrepancy of around 27% between the Poorest and the Richest people, and a nearly-doubled increased percentage of births delivered by C-section between the Richer and the Richest people. The clear trend for the Richest people to have births delivered by C-section suggests that income is a huge factor in determining whether births are delivered by C-section or not. This may link to the possibility for the Richest people to access and afford a better and top quality health system. The Poorest people have the lowest percentage of C-sections, likely because they couldn't afford it, or because they were treated differently. This suggests there is a poverty gap in access to and education in birthing choices and healthcare.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:40:48.873340+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

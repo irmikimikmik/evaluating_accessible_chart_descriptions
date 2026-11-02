@@ -1,0 +1,26 @@
+{
+  "chart": "2122",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 0.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a line plot entitled \u201cFederal Reserve federal funds funds [sic] interest rate target\u201d that plots the interest rate target by Year. The interest rate target is plotted on the vertical y-axis from 0 to 6%. The Year is plotted on the horizontal x-axis from 2005 to 2015. From 2005 to 2007 the interest rate target increased from approximately 2 to 5 percent. From 2007 to 2008 it stayed the same at around 5 percent. From 2009 to 2015, the interest rate target remained flat at around 0 percent. The Federal Reserve interest rate rapidly increased from 2005 to 2007, going from 2 percent to 6 percent, reaching a plateau at 6 percent between 2006 and the end of 2007, and then sharply decreasing between 2008 and 2009, falling to almost 0 percent. From 2009 to 2015, the interest rate stays steady at around 0 percent. Before the 2008 financial crisis, the Federal Reserve interest rate was constantly increasing. Then, because of the financial crisis, the interest rate plummeted to almost 0 percent from 2009 onwards. This is because the Federal Reserve had to provide liquidity to the market.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:40:54.450311+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

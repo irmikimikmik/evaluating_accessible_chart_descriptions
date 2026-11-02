@@ -1,0 +1,26 @@
+{
+  "chart": "2230",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a multi-line chart entitled \u201cLower and Delay the Epidemic Peak\u201d. The chart plots the number of cases by the Time Since First Case. The number of cases is plotted on the vertical y-axis. The Time Since First Case is plotted on the horizontal x-axis. One of the lines is dotted and represents \u201cuncontrolled transmission\u201d. Another line is solid and represents \u201cwith controls\u201d. A horizontal dashed line represents \u201chealthcare system capacity (ICUs, ER visits, etc.)\u201d. An annotation in the chart reads \u201ccontrol measures slow the spread of disease and reduce burden on hospitals.\u201d The chart shows two possible extremes of the rate of rise and decline of COVID-19 cases. The two possible extremes (controlled and uncontrolled) are presented as two different lines. If the COVID-19 transmission is uncontrolled, the epidemic ends sooner. If the COVID-19 transmission is controlled, the epidemic ends later. If the transmission is uncontrolled, there are more simultaneous cases. If the transmission is controlled, there are fewer simultaneous cases. If the transmission is uncontrolled, the number of cases exceeds the capacity of the healthcare system. If the transmission is controlled, the healthcare system can support all the cases. In other words, the use of control measures allows the healthcare system to support all of the people who contract COVID-19 over time, although the epidemic may last longer as a result. The purpose of the chart is not to provide exact numbers, but to communicate to the public that there are two main ways the current crisis can play out: with and without control measures. The chart conveys that control measures provide security and protection to all members of society by not exceeding the capacity of the healthcare system (ICUs, ER visits, etc.).",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:44:20.269502+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

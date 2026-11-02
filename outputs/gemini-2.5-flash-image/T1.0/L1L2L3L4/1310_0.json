@@ -1,0 +1,26 @@
+{
+  "chart": "1310",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a vertical grouped bar chart entitled \u201cDecrease in Mortality Rate of Adult Males and Females Over a Quarter Century\u201d. The y-axis plots the Adult Mortality Rate (per 1000 Adults) from 0 to 600 with an increment of 50. The x-axis shows repeating bar-pairs for the years 1990 and 2015 by country and demographic (male or female). In India and Bangladesh female mortality has decreased by a higher percentage (around 40%) when male mortality has only decreased by almost half that percentage (23%). On the other hand, in the United State female mortality has only decreased by 11% while male mortality has decreased by double that amount at 22%. China shows a significant decrease in mortality rate of 36% for males and 38% for females. The lowest mortality rate in 2015 for both males and females was in China. Every country's adult mortality rates for both males and for females have decreased over the course of 25 years from 1990 to 2015. For all countries except the USA, this is more marked among females than males. In the USA, this is the reverse, and the mortality rate among males has dropped at double the rate than among females. Of the countries shown, Rwanda's death rate was particularly high for both males and females, but has dropped considerably for both, putting its current mortality rate on a par with the other countries. The mortality rates decrease and the percentages are lower in countries such as the USA and China where they have fairly advanced healthcare. Bangladesh and India mortality rates are roughly the same even though their populations are vastly different. The percent decrease in male mortality rate is exactly the same in Bangladesh and India, even though India has far more people in their country. Overall, we can see that from 1990 to 2015 every country exhibits a decrease in the adult mortality rate. This decrease in mortality rate of both sexes might be explained by an increase in standard of living and development of medicine and technology.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:44:25.462682+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 0
+}

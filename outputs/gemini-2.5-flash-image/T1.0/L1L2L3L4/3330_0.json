@@ -1,0 +1,36 @@
+{
+  "chart": "3330",
+  "model": "gemini-2.5-flash-image",
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "temperature": 1.0,
+  "prompt": "Generate a chart from the following description. Use only the information in the description. Do not use outside knowledge about the topic, the dataset, or real-world events, even if you recognize them. Output only one chart.\nDescription: This is a scatter plot entitled \u201cTotal COVID-19 tests conducted vs. Confirmed cases\u201d that plots the total tests by the total confirmed cases of COVID-19. The total tests are plotted on the vertical y-axis from 10,000 to 1 million. The total confirmed cases are plotted on the horizontal x-axis from 61 to 100,000 using a logarithmic scale. The plotted countries are color coded by their continent: Africa (gold), Asia (green), Europe (blue), North America (red), Oceania (purple), South America (burgundy). The number of COVID-19 tests ranges from 10,000 to 1 million. The number of confirmed cases ranges from 61 to 100,000. The USA has the highest number of tests and the highest number confirmed cases. Bolivia has the lowest number of tests and about 1000 confirmed cases. Uganda has a low number of tests and the lowest number of cases, about 100. In most continents, there is a strong positive correlation between the total number of tests conducted, and the number of COVID-19 cases: the higher the total of tests, the higher the number of cases, and vice-versa. The countries with the lowest number of tests and cases appear to be in Africa. In general, the countries with the highest number of tests and cases appear to be in North America and Europe. Overall, countries that are considered to be wealthier (such as the United States) have been able to conduct more tests and report more confirmed COVID-19 cases. Countries in Africa have done the fewest COVID-19 tests, but this can't confirm that they also have the lowest number of cases, which may be unknown due to their relatively limited testing.",
+  "status": "ok",
+  "attempts": [
+    {
+      "attempt": 0,
+      "seed": 0,
+      "time": "2026-11-02T00:44:40.850080+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.NO_IMAGE",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "no_image"
+    },
+    {
+      "attempt": 1,
+      "seed": 1,
+      "time": "2026-11-02T00:44:41.377501+00:00",
+      "response_text": "",
+      "finish_reason": "FinishReason.STOP",
+      "finish_message": null,
+      "prompt_feedback": "None",
+      "outcome": "image"
+    }
+  ],
+  "retries_needed": 1
+}
