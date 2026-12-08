@@ -1,0 +1,271 @@
+chart_ID,level,element,outcome (regenerated VS original chart),notes (do not look at the description yet),cause (description),notes,type,difficulty,topic
+1111,L1,chart type,preserved,,,“horizontal bar chart”,bar,easy,academic
+1111,L1,encoding channels,lost,bars no longer encode magnitude,not rendered,“horizontal bar chart” implies bar length encodes the percent,bar,easy,academic
+1111,L1,title,preserved,,,"""entitled “Adolescent pregnancy by geographic location, in percent, 2006/2007”. """,bar,easy,academic
+1111,L1,axis ranges,fabricated,x axis is made up,model supplied,"x axis is not stated (no numeric scale, or max or min of the axis)",bar,easy,academic
+1111,L1,labels,preserved,,,y: “Geographic location”. x: “percent of women aged 15-19 who have begun childbearing”,bar,easy,academic
+1111,L1,colors,fabricated,a new color was added,model supplied,,bar,easy,academic
+1111,L2,descriptive statistics,preserved,,,"""The Total rate of pregnancy is 15.4%.""",bar,easy,academic
+1111,L2,extrema,preserved,,,"""The Total rate of pregnancy is 15.4%."" and ""Rural women have the highest rate of pregnancy at 17.9%. Urban women have the lowest rate of pregnancy at 11.8%.""",bar,easy,academic
+1111,L2,outliers,n/a,,,,bar,easy,academic
+1111,L2,correlations,n/a,,,,bar,easy,academic
+1111,L2,point-wise comparisons,preserved,,,"""The percentage of pregnant adolescents is higher in Rural locations than in Urban ones.""",bar,easy,academic
+1111,L3,complex trends,n/a,,,,bar,easy,academic
+1111,L3,pattern synthesis,altered,,underspecified,"""The percentage of adolescents who have begun childbearing in Rural locations corresponds to almost one fifth. The percentage of adolescents who have begun childbearing in Urban locations corresponds to almost one eighth."" these relationships are no longer there",bar,easy,academic
+1111,L3,exceptions,n/a,,,,bar,easy,academic
+1111,L4,domain-specific insights,,,,,bar,easy,academic
+1111,L4,current events,,,,,bar,easy,academic
+1111,L4,social and political context,,,,,bar,easy,academic
+1111,L4,explanations,,,,,bar,easy,academic
+1121,L1,chart type,preserved,,,horizontal bar chart,bar,easy,business
+1121,L1,encoding channels,lost,bars no longer encode magnitude,not rendered,“horizontal bar chart” implies bar length encodes agreement,bar,easy,business
+1121,L1,title,preserved,,,“China leads in government support for innovation”,bar,easy,business
+1121,L1,axis ranges,lost,y: 9 of 13 countries missing,underspecified,The description only hints at them (L4 regional ranges).,bar,easy,business
+1121,L1,labels,preserved,,,y: “Country”. x: “percentage agreement” with “Government drives most innovation”,bar,easy,business
+1121,L1,colors,fabricated,China is darker (an emphasis the original doesn’t have),not stated,,bar,easy,business
+1121,L2,descriptive statistics,n/a,,,,bar,easy,business
+1121,L2,extrema,preserved,"china is max, germany is min",,China has the highest agreement (35%) while Germany has the lowest (2%).,bar,easy,business
+1121,L2,outliers,n/a,,,,bar,easy,business
+1121,L2,correlations,n/a,,,,bar,easy,business
+1121,L2,point-wise comparisons,lost,comparisons among the four shown are preserved; those involving the nine missing countries are lost,underspecified,USA (6%) less than China; South Korea (27%) “second only to China”,bar,easy,business
+1121,L3,complex trends,n/a,,,,bar,easy,business
+1121,L3,pattern synthesis,preserved,overall decrease from asian to non asian countries,,“a very sharp drop-off in agreement” from China to Germany,bar,easy,business
+1121,L3,exceptions,n/a,,,,bar,easy,business
+1121,L4,domain-specific insights,,,,,bar,easy,business
+1121,L4,current events,,,,,bar,easy,business
+1121,L4,social and political context,,,,,bar,easy,business
+1121,L4,explanations,,,,,bar,easy,business
+1212,L1,chart type,preserved,,,,bar,medium,academic
+1212,L1,encoding channels,lost,bars no encode magnitude but not quite?,not rendered,,bar,medium,academic
+1212,L1,title,preserved,,,,bar,medium,academic
+1212,L1,axis ranges,altered,"y axis is altered in order, the range is correct",conflicting,"""The percent of births delivered by C-section is plotted on the vertical y-axis from 0 to 25."" It's actually 0-35.",bar,medium,academic
+1212,L1,labels,altered,the axis label for the y axis is looking real weird,model supplied,,bar,medium,academic
+1212,L1,colors,fabricated,Richest is darker (an emphasis the original doesn’t have),model supplied,,bar,medium,academic
+1212,L2,descriptive statistics,n/a,,,,bar,medium,academic
+1212,L2,extrema,preserved,"max is richest, min is poorest",,,bar,medium,academic
+1212,L2,outliers,n/a,,,,bar,medium,academic
+1212,L2,correlations,preserved,"as income increases, the c-section percentage increases",,,bar,medium,academic
+1212,L2,point-wise comparisons,altered,the values on the bars don't preserve the previous comparisons (especially something that is not min or max),underspecified,"""nearly doubled"" and ""max-min is 27"" are good but they don't say anything about the middle values in the chart.",bar,medium,academic
+1212,L3,complex trends,lost,"the rate of increase rises as people get richer, which is not preserved",not stated,"don't say anything about the rate of increase, that's why the rise from poorest to richer looks almost uniform.",bar,medium,academic
+1212,L3,pattern synthesis,preserved,there is an increase in general,,,bar,medium,academic
+1212,L3,exceptions,n/a,,,,bar,medium,academic
+1212,L4,domain-specific insights,,,,,bar,medium,academic
+1212,L4,current events,,,,,bar,medium,academic
+1212,L4,social and political context,,,,,bar,medium,academic
+1212,L4,explanations,,,,,bar,medium,academic
+1310,L1,chart type,preserved,,,,bar,hard,academic
+1310,L1,encoding channels,lost,bars no longer encode magnitude,,vertical grouped bar chart entitled,bar,hard,academic
+1310,L1,title,altered,"Typo ""Centry""",model supplied,,bar,hard,academic
+1310,L1,axis ranges,lost,Where is Rwanda? RIP. Also y-axis values are made up,not stated,"Also, categorical axes aren't mentioned.",bar,hard,academic
+1310,L1,labels,lost,"The x-axis doesn't show the years correctly, and where is the legend?",underspecified,"""The x-axis shows repeating bar-pairs for the years 1990 and 2015 by country and demographic (male or female)."" It should've said a pair or bar-pairs? Not clear enough to me. ",bar,hard,academic
+1310,L1,colors,lost,The colors don't show female or male,not stated,,bar,hard,academic
+1310,L2,descriptive statistics,lost,The summary of decrease is no longer rendered (e.g. 23.7% <down_arrow>),not rendered,"""In India and Bangladesh female mortality has decreased by a higher percentage (around 40%) when male mortality has only decreased by almost half that percentage (23%). On the other hand, in the United State female mortality has only decreased by 11% while male mortality has decreased by double that amount at 22%. China shows a significant decrease in mortality rate of 36% for males and 38% for females.""",bar,hard,academic
+1310,L2,extrema,lost,Where is Rwanda? RIP,underspecified,"Min is mentioned, not max... ""The lowest mortality rate in 2015 for both males and females was in China.""",bar,hard,academic
+1310,L2,outliers,n/a,,,,bar,hard,academic
+1310,L2,correlations,n/a,,,,bar,hard,academic
+1310,L2,point-wise comparisons,lost,,not stated,"There is no mention of where these values are, only how much they have decreased from male to femal or 1990 to 2015.",bar,hard,academic
+1310,L3,complex trends,lost,female have almost always less mortality rates -- no longer apparent in the graph,not rendered,"""For all countries except the USA, this is more marked among females than males. In the USA, this is the reverse, and the mortality rate among males has dropped at double the rate than among females.""",bar,hard,academic
+1310,L3,pattern synthesis,lost,always a decrease in mortality since 1990 -- no longer apparent in the graph,not rendered,"""Every country's adult mortality rates for both males and for females have decreased over the course of 25 years from 1990 to 2015.""",bar,hard,academic
+1310,L3,exceptions,lost,Rwanda isn't shown,not rendered,"""Of the countries shown, Rwanda's death rate was particularly high for both males and females,""",bar,hard,academic
+1310,L4,domain-specific insights,,,,,bar,hard,academic
+1310,L4,current events,,,,,bar,hard,academic
+1310,L4,social and political context,,,,,bar,hard,academic
+1310,L4,explanations,,,,,bar,hard,academic
+1330,L1,chart type,altered,converted to bar?,underspecified,what kind of illustration?,bar,hard,journalism
+1330,L1,encoding channels,lost,the bar height doesn't encode pills per person,underspecified,"""The number of opioid overdoses is represented by each red pill equaling 10"" doesn't have enough context about creating each bar in the shape of a pill box.",bar,hard,journalism
+1330,L1,title,preserved,,,,bar,hard,journalism
+1330,L1,axis ranges,lost,"Where is 2009? what about 2010? also, y-axis has made up ranges.",not rendered,"""The Year is plotted on the horizontal x-axis from 2006 to 2011."" and ""The Number of pills per person is plotted on the vertical y-axis from 0 to 90.""",bar,hard,journalism
+1330,L1,labels,fabricated,what are those numbers on the bars? confusion. Seems made up.,not stated,These numbers are never mentioned in the description,bar,hard,journalism
+1330,L1,colors,preserved,"the red color no indicates the number of opioid overdoses, the white/blue serves as the number of pills. Essentially, two colors.",,,bar,hard,journalism
+1330,L2,descriptive statistics,n/a,,,,bar,hard,journalism
+1330,L2,extrema,preserved,"2006 is min, 2011 is max",,,bar,hard,journalism
+1330,L2,outliers,altered,2009 is outlier in pills per person vs overdoses. This is not as clear in the regenerated graph but the labels on the bars kinda help with that?,not rendered,"""2009 was an exception to this trend."" ""Although 2009 was a year with one of the highest number of pills per person, the number of opioid overdoses was the lowest.""",bar,hard,journalism
+1330,L2,correlations,lost,"number of overdoses should increase with the number of pills, but doesn't",not rendered,"In West Virginia, there is a positive correlation between the number of opioid pills per person and the number of overdoses per year.",bar,hard,journalism
+1330,L2,point-wise comparisons,fabricated,"For example, 2011 should have more overdoses than 2008 and 2009...",model supplied,"""2011 was the year with the highest number of opioid overdoses.""",bar,hard,journalism
+1330,L3,complex trends,n/a,,,,bar,hard,journalism
+1330,L3,pattern synthesis,altered,"overall increase in pills per person, not a increase in the opioid overdose percentage though.",model supplied,"""On average, there has been a steady increase in both the number of opioid pills per person and the number of opioid overdoses in West Virginia""",bar,hard,journalism
+1330,L3,exceptions,lost,No dip for 2009.,not rendered,"""While there is a steadily increasing trend in opioid overdoses per year, there was a dip in 2009, which indicates fewer overdoses despite the number of opioid pills per person continuing to increase""",bar,hard,journalism
+1330,L4,domain-specific insights,,,,,bar,hard,journalism
+1330,L4,current events,,,,,bar,hard,journalism
+1330,L4,social and political context,,,,,bar,hard,journalism
+1330,L4,explanations,,,,,bar,hard,journalism
+2122,L1,chart type,preserved,,,,line,easy,business
+2122,L1,encoding channels,preserved,the line does represent the y axis value,,,line,easy,business
+2122,L1,title,preserved,,,,line,easy,business
+2122,L1,axis ranges,altered,what is the y axis ordering doing? same w the x-axis. The ranges are correct in both but the ordering is not preserved,underspecified,"The range is provided, not the incremens.",line,easy,business
+2122,L1,labels,fabricated,the y axis label is definitely not english,model supplied,"the typos are the model's doing, the description is rather clear ""The interest rate target is plotted on the vertical y-axis from 0 to 6%.""",line,easy,business
+2122,L1,colors,preserved,,,,line,easy,business
+2122,L2,descriptive statistics,altered,the increase and stable areas are gone,not rendered,"From 2005 to 2007 the interest rate target increased from approximately 2 to 5 percent... From 2009 to 2015, the interest rate target remained flat at around 0 percent.",line,easy,business
+2122,L2,extrema,lost,max is lost,underspecified,"Not as clear as to where the values lie for the max, but could be derived at least which year it belongs to from statistical relations.",line,easy,business
+2122,L2,outliers,n/a,,,,line,easy,business
+2122,L2,correlations,preserved,decrease over time is preserved,,,line,easy,business
+2122,L2,point-wise comparisons,n/a,,,,line,easy,business
+2122,L3,complex trends,lost,"the rapid increase is gone, sharp decrease isn't preserved",conflicting,"""rate rapidly increased from 2005 to 2007, going from 2 percent to 6 percent"" -- should've been 5%.",line,easy,business
+2122,L3,pattern synthesis,altered,"plateau is gone, and the stable 0% from 09 to 15 isn't rendered as the originals, but, there is a change in how rapid the decline is starting 2009.",model supplied,"""From 2009 to 2015, the interest rate stays steady at around 0 percent.""",line,easy,business
+2122,L3,exceptions,n/a,,,,line,easy,business
+2122,L4,domain-specific insights,,,,,line,easy,business
+2122,L4,current events,,,,,line,easy,business
+2122,L4,social and political context,,,,,line,easy,business
+2122,L4,explanations,,,,,line,easy,business
+2220,L1,chart type,preserved,,,,line,medium,business
+2220,L1,encoding channels,preserved,line height encodes y-axis,,,line,medium,business
+2220,L1,title,preserved,,,,line,medium,business
+2220,L1,axis ranges,lost,Where is IBM? Axis ranges are good but the increments are rough again.,not rendered,"""The years are plotted on the horizontal x-axis from 2000 to 2010 with an increment of 2 years. The prices are plotted on the vertical y-axis from 0 to 800 with an increment of 200."" ""The corporations include AAPL (Apple), AMZN (Amazon), GOOG (Google), IBM (IBM), and MSFT (Microsoft)""",line,medium,business
+2220,L1,labels,altered,Typo for the y-axis (Priice),model supplied,,line,medium,business
+2220,L1,colors,fabricated,"GOOG and MSFT has the same colors, there is no mapping for the green, amazon and apple have the same colors on the legend.",model supplied,,line,medium,business
+2220,L2,descriptive statistics,n/a,,,,line,medium,business
+2220,L2,extrema,altered,2010's max seems green instead of blue (GOOG). MSFT is in fact the min,model supplied,"""Since mid-2004, GOOG had a steep increase in its stock price, and has the highest stock price since then."" ""MSFT has had the lowest stock price since around mid 2004, and there has been little change in its stock price over the years.""",line,medium,business
+2220,L2,outliers,n/a,,,,line,medium,business
+2220,L2,correlations,preserved,overall increase across the years is good,,,line,medium,business
+2220,L2,point-wise comparisons,altered,"the green and orange stocks are way too high, seems competing with google",model supplied,"""Beneath GOOG, AAPL has the second highest stock price since 2007, followed by AMZN, and then MSFT.""",line,medium,business
+2220,L3,complex trends,preserved,GOOG rise and dip is nicely rendered. IBM is lost ,,"""IBM has almost had the same value over the years, with a slight depression from 2002 to 2007 but still keeping it's value around 100. """,line,medium,business
+2220,L3,pattern synthesis,altered,"there is a rise right before 2008, which is apparent. Then there is a dip at 2009 in the original, the regenerated version barely draws this. The rest of the rise besides GOOG is not gradual.",,"""In mid-2004, GOOG shares surged up, permanently exceeding the stock prices of the other four companies. GOOG took off from 2004 to 2008 and then took a big hit in 2008. All the other stock prices stay mostly steady for ten years, gradually rising, but nowhere close to as much as GOOG’s dramatic rise.""",line,medium,business
+2220,L3,exceptions,n/a,,,,line,medium,business
+2220,L4,domain-specific insights,,,,,line,medium,business
+2220,L4,current events,,,,,line,medium,business
+2220,L4,social and political context,,,,,line,medium,business
+2220,L4,explanations,,,,,line,medium,business
+2230,L1,chart type,preserved,,,,line,medium,journalism
+2230,L1,encoding channels,preserved,,,,line,medium,journalism
+2230,L1,title,preserved,,,,line,medium,journalism
+2230,L1,axis ranges,preserved,,,,line,medium,journalism
+2230,L1,labels,preserved,,,,line,medium,journalism
+2230,L1,colors,preserved,,,,line,medium,journalism
+2230,L2,descriptive statistics,n/a,,,,line,medium,journalism
+2230,L2,extrema,preserved,max and mins are the same,,,line,medium,journalism
+2230,L2,outliers,n/a,,,,line,medium,journalism
+2230,L2,correlations,lost,the red line peaks sooner than the blue line as time passes.,underspecified,"Mentioned in L3: ""If the COVID-19 transmission is uncontrolled, the epidemic ends sooner. "" ""The two possible extremes (controlled and uncontrolled) are presented as two different lines.""",line,medium,journalism
+2230,L2,point-wise comparisons,altered,The control line looks like it starts at a lower point. The red line looks like it's always higher than healthcare system capacity.,underspecified,"Mentioned in L3: ""If the transmission is uncontrolled, the number of cases exceeds the capacity of the healthcare system. If the transmission is controlled, the healthcare system can support all the cases""",line,medium,journalism
+2230,L3,complex trends,n/a,,,,line,medium,journalism
+2230,L3,pattern synthesis,altered,both lines should have values below capacity and above capacity.,underspecified,,line,medium,journalism
+2230,L3,exceptions,n/a,,,,line,medium,journalism
+2230,L4,domain-specific insights,,,,,line,medium,journalism
+2230,L4,current events,,,,,line,medium,journalism
+2230,L4,social and political context,,,,,line,medium,journalism
+2230,L4,explanations,,,,,line,medium,journalism
+2231,L1,chart type,altered,What is that random rectangle,model supplied,,line,medium,journalism
+2231,L1,encoding channels,preserved,,,,line,medium,journalism
+2231,L1,title,preserved,,,,line,medium,journalism
+2231,L1,axis ranges,altered,"ranges are correct, the progression isn't",underspecified,"The increments aren't provided: ""This is a multi-line chart entitled “US ad spending forecast”. The chart plots ad spending by year. Ad spending is plotted on the vertical y-axis from 0 to $100 billion.""",line,medium,journalism
+2231,L1,labels,lost,One of print and mobile doesn't even have a line,not rendered,"Different media are encoded by different colors: TV (light blue), Print (dark blue), Mobile (light purple), and All digital (dark purple).",line,medium,journalism
+2231,L1,colors,lost,Print and mobile do not have colors assigned in the label,not rendered,"Different media are encoded by different colors: TV (light blue), Print (dark blue), Mobile (light purple), and All digital (dark purple).",line,medium,journalism
+2231,L2,descriptive statistics,n/a,,,,line,medium,journalism
+2231,L2,extrema,altered,"TV looks max at the end, min is unclear",not stated,"""The ad spending for TV has risen gradually from around 60 billion to 75 billion from 2010 to 2019. This was the smallest increase of the media types that increased. All Digital ad spending increased rapidly from 25 billion to around 90 billion in this time period"" no mention of max or min, just the trends.",line,medium,journalism
+2231,L2,outliers,n/a,,,,line,medium,journalism
+2231,L2,correlations,preserved,"Overall increase as the years progress (except Print, addressed in exceptions)",,,line,medium,journalism
+2231,L2,point-wise comparisons,altered,The starting point requires all digital to be lower than print,not stated,"No starting point is mentioned, only the rate of increase",line,medium,journalism
+2231,L3,complex trends,fabricated,All have a dramatic rise after 2014 which wasn't there in the original,model supplied, The model incorrectly applied the rapid increase of mobile ads to TV ads.,line,medium,journalism
+2231,L3,pattern synthesis,preserved,"All digital does the most dramatical rise, with TV having less of an increase in rate. Still more dramatic though (adressed in complex trends)",,"""Initially, Mobile ad spending increased steadily, but from 2014 it increased rapidly until 2019"" ""TV ad spending has been only gradually increasing from 2010 to 2019""",line,medium,journalism
+2231,L3,exceptions,lost,The only decreasing line in dark blue is lost,not rendered,"By contrast, Print ad spending has been steadily decreasing.",line,medium,journalism
+2231,L4,domain-specific insights,,,,,line,medium,journalism
+2231,L4,current events,,,,,line,medium,journalism
+2231,L4,social and political context,,,,,line,medium,journalism
+2231,L4,explanations,,,,,line,medium,journalism
+2320,L1,chart type,preserved,,,,line,hard,business
+2320,L1,encoding channels,lost,The lines no longer encode information about the y-axis due to the split,not rendered,multi-line chart,line,hard,business
+2320,L1,title,preserved,,,,line,hard,business
+2320,L1,axis ranges,altered,"The ranges are correct, increments are not",underspecified,Increments are not provided: The percent inflation is plotted on the vertical y-axis from 0 to 6%. The year is plotted on the horizontal x-axis from 2006 to 2015. ,line,hard,business
+2320,L1,labels,altered,The y-axis label isn't in english,model supplied,,line,hard,business
+2320,L1,colors,preserved,,,,line,hard,business
+2320,L2,descriptive statistics,preserved,overall is present in both graphs,,,line,hard,business
+2320,L2,extrema,altered,the global maxima is no longer at 08 or 10 but rather 15. the minima is correct to be 2015 for the blue line but overall should have 2015 too.,model supplied,"The “Overall” inflation rate reaches its highest point at the end of both 2008 and 2011. The inflation rate “Excluding food, energy, alcohol and tobacco” reached its highest point in mid 2011. The “Overall” inflation rate reached its lowest point in 2015. The inflation rate “Excluding food, energy, alcohol and tobacco” reached its lowest point in 2015.",line,hard,business
+2320,L2,outliers,n/a,,,,line,hard,business
+2320,L2,correlations,n/a,,,,line,hard,business
+2320,L2,point-wise comparisons,altered,The relationship between overall and the other line is not preserved.,not stated,"Not stated in L2 at least, although the one cell below tries to cover that in L3?",line,hard,business
+2320,L3,complex trends,lost,The spike representing the 08 crash is gone,not rendered,"However, the “Overall” inflation rate greatly exceeds the “Excluded” rate in 2008 to 2009, suggesting that the inflation for food, energy, alcohol, and tobacco increased significantly during these years.",line,hard,business
+2320,L3,pattern synthesis,preserved,"The drop from 12 and the overall rise to 12 are there, but nothing else really.",underspecified,"The “Overall” inflation rate and the inflation rate excluding food, energy, alcohol, and tobacco have remained fairly consistent over time.",line,hard,business
+2320,L3,exceptions,n/a,,,,line,hard,business
+2320,L4,domain-specific insights,,,,,line,hard,business
+2320,L4,current events,,,,,line,hard,business
+2320,L4,social and political context,,,,,line,hard,business
+2320,L4,explanations,,,,,line,hard,business
+3110,L1,chart type,preserved,,,,scatter,easy,academic
+3110,L1,encoding channels,preserved,,,,scatter,easy,academic
+3110,L1,title,altered,"Title isn't rendered correctly (""Faithful"")",model supplied,This is a scatter plot entitled “Old Faithful Eruptions” that plots Waiting Time Between Eruptions (Min) by Eruption Duration (Min).,scatter,easy,academic
+3110,L1,axis ranges,altered,"Range is correct, increments are not",model supplied,Increments are mentioned: The Waiting Time Between Eruptions is plotted on the vertical y-axis from 50 to 90 with an increment of 10 minutes. The Eruption Duration is plotted on the horizontal x-axis from 1.5 to 5.0 with an increment of 0.5 minutes.,scatter,easy,academic
+3110,L1,labels,altered,y-axis label isn't rendered correctly,model supplied,This is a scatter plot entitled “Old Faithful Eruptions” that plots Waiting Time Between Eruptions (Min) by Eruption Duration (Min).,scatter,easy,academic
+3110,L1,colors,preserved,,,,scatter,easy,academic
+3110,L2,descriptive statistics,lost,The dashed line that summarizes the average trend is no longer here,not stated,Description doesn't mention this,scatter,easy,academic
+3110,L2,extrema,preserved,"min duration between eruptions is at min time in betwee, and max is at max.",,,scatter,easy,academic
+3110,L2,outliers,preserved,The middle part of the chart continues to have a couple examples that are neither min duration nor max.,,,scatter,easy,academic
+3110,L2,correlations,n/a,,,,scatter,easy,academic
+3110,L2,point-wise comparisons,altered,there is significantly more data points on the graph to compare with each other,not stated,It's not specified how many data points we're working with,scatter,easy,academic
+3110,L3,complex trends,n/a,,,,scatter,easy,academic
+3110,L3,pattern synthesis,preserved,,,,scatter,easy,academic
+3110,L3,exceptions,n/a,,,,scatter,easy,academic
+3110,L4,domain-specific insights,,,,,scatter,easy,academic
+3110,L4,current events,,,,,scatter,easy,academic
+3110,L4,social and political context,,,,,scatter,easy,academic
+3110,L4,explanations,,,,,scatter,easy,academic
+3130,L1,chart type,preserved,,,,scatter,easy,journalism
+3130,L1,encoding channels,preserved,,,,scatter,easy,journalism
+3130,L1,title,altered,"“Gun ownership vs, gun deaths, by state” The period is now a comma",model supplied,"“Gun ownership vs. gun deaths, by state”",scatter,easy,journalism
+3130,L1,axis ranges,altered,"Range is correct, increments are not",not stated,"""plots Gun Deaths Per 100,000 by Gun Ownership (% of Households). The Gun Deaths Per 100,000 is plotted on the vertical y-axis from 0 to 20. The Gun Ownership (by % of Households) is plotted on the horizontal x-axis from 0 to 70."" Increments are not mentioned",scatter,easy,journalism
+3130,L1,labels,altered,y-axis label isn't rendered correctly,model supplied,,scatter,easy,journalism
+3130,L1,colors,preserved,,,,scatter,easy,journalism
+3130,L2,descriptive statistics,preserved,The average line is drawn.,,,scatter,easy,journalism
+3130,L2,extrema,preserved,"Hawaii is min, Wyoming is max",,,scatter,easy,journalism
+3130,L2,outliers,lost,"Nevada and Louisiana as the outliers on the y-axis, and South Dakota as the outlier on the x-axis is not preserved.",underspecified,"""The most gun deaths per 100,000 people occurred in Louisiana and Wyoming, but Louisiana has 50% household gun ownership and Wyoming has 70% household gun ownership.""",scatter,easy,journalism
+3130,L2,correlations,preserved,general increase as gun ownership increases,,,scatter,easy,journalism
+3130,L2,point-wise comparisons,n/a,,,,scatter,easy,journalism
+3130,L3,complex trends,altered,All dots are collapsed to the average line.,underspecified,"""The visual trend suggests that higher rates of gun ownership by household lead to more gun deaths. However, there are some exceptions to this trend, such as South Dakota, where 60% of households own guns, but there are only around 9 deaths per 100,000 people."" <- Should've been in L2 btw",scatter,easy,journalism
+3130,L3,pattern synthesis,preserved,The 40-50% area of the x-axis is the densest,,,scatter,easy,journalism
+3130,L3,exceptions,fabricated,"There are vertical lines of dots in 10, 20 and 30% areas of the x-axis",model supplied,,scatter,easy,journalism
+3130,L4,domain-specific insights,,,,,scatter,easy,journalism
+3130,L4,current events,,,,,scatter,easy,journalism
+3130,L4,social and political context,,,,,scatter,easy,journalism
+3130,L4,explanations,,,,,scatter,easy,journalism
+3220,L1,chart type,preserved,,,,scatter,medium,business
+3220,L1,encoding channels,preserved,shapes and colors encode diff entities,,,scatter,medium,business
+3220,L1,title,preserved,,,,scatter,medium,business
+3220,L1,axis ranges,altered,The axis ranges and their increments are different,conflicting,"""x-axis from 0 to 250 with an increment of 50. Miles_per_Gallon is plotted on the vertical y-axis from 0 to 50 with an increment of 10.""",scatter,medium,business
+3220,L1,labels,altered,The legend is rendered weird,model supplied,text rendering issue,scatter,medium,business
+3220,L1,colors,preserved,,,,scatter,medium,business
+3220,L2,descriptive statistics,fabricated,"there's a (80,48) and (230,12) that is not present in the original graph",model supplied,No mention of these values in the description,scatter,medium,business
+3220,L2,extrema,altered,"max miles per gallon should've been Japan, not USA",model supplied,"""Japan produces the car with the greatest Miles_per_Gallon""",scatter,medium,business
+3220,L2,outliers,lost,"Outliers in both groups (orange and blues, and the reds) are completely lost. There is absolutely no overlap preserved between the shapes.",not stated,No mention of outliers in any class.,scatter,medium,business
+3220,L2,correlations,preserved,"USA is on the right, Japan and Europe more on the left. Same with down and up.",,,scatter,medium,business
+3220,L2,point-wise comparisons,lost,"An incredibly high number of data samples are lost, there are very few shapes on the graph.",not stated,No mention of the number of samples (N),scatter,medium,business
+3220,L3,complex trends,altered,"The curve is gone, overall shape looks diff",underspecified,"The curve is not captured in the description, it states it as if it's a ""y=x"" line.",scatter,medium,business
+3220,L3,pattern synthesis,altered,"Blues are just as spread out as the oranges in the original, but oranges look way more dense in the regenerated.",not stated,No mention of spreads at all.,scatter,medium,business
+3220,L3,exceptions,n/a,,,,scatter,medium,business
+3220,L4,domain-specific insights,,,,,scatter,medium,business
+3220,L4,current events,,,,,scatter,medium,business
+3220,L4,social and political context,,,,,scatter,medium,business
+3220,L4,explanations,,,,,scatter,medium,business
+3310,L1,chart type,preserved,,,,scatter,hard,academic
+3310,L1,encoding channels,preserved,,,,scatter,hard,academic
+3310,L1,title,preserved,,,,scatter,hard,academic
+3310,L1,axis ranges,altered,Increments are weird again,not stated,"Again, not mentioned",scatter,hard,academic
+3310,L1,labels,lost,"""Women live more"" as well as the ""Income - Age divide"" is gone, also x axis label is unreadable",underspecified,"Mentioned in L3 but only partly ""There is a visible gap between high and low income countries, indicated by the Income-Age Divide line""",scatter,hard,academic
+3310,L1,colors,preserved,,,,scatter,hard,academic
+3310,L2,descriptive statistics,n/a,,,,scatter,hard,academic
+3310,L2,extrema,preserved,,,,scatter,hard,academic
+3310,L2,outliers,n/a,,,,scatter,hard,academic
+3310,L2,correlations,preserved,high income live longer,,,scatter,hard,academic
+3310,L2,point-wise comparisons,n/a,,,,scatter,hard,academic
+3310,L3,complex trends,lost,there is no longer a diff between men and women,not rendered,"""In low income countries, men have an average life expectancy about 60 years, and women have an average life expectancy of about 65 years. In high income countries, the average life expectancy is about 77 years for men and 82 years for women.""",scatter,hard,academic
+3310,L3,pattern synthesis,altered,Clusters looks way more spread out,not stated,,scatter,hard,academic
+3310,L3,exceptions,n/a,,,,scatter,hard,academic
+3310,L4,domain-specific insights,,,,,scatter,hard,academic
+3310,L4,current events,,,,,scatter,hard,academic
+3310,L4,social and political context,,,,,scatter,hard,academic
+3310,L4,explanations,,,,,scatter,hard,academic
+3330,L1,chart type,preserved,,,,scatter,hard,journalism
+3330,L1,encoding channels,preserved,,,,scatter,hard,journalism
+3330,L1,title,preserved,,,,scatter,hard,journalism
+3330,L1,axis ranges,lost,"south america wya  and also why the fuq is uganda on the y axis lol, also where are the country names",not rendered,it's mentioned in the description,scatter,hard,journalism
+3330,L1,labels,preserved,,,,scatter,hard,journalism
+3330,L1,colors,preserved,,,,scatter,hard,journalism
+3330,L2,descriptive statistics,n/a,,,,scatter,hard,journalism
+3330,L2,extrema,altered,min should've been Uganda. The values' texts are written but the dots on the chart aren't right.,model supplied,,scatter,hard,journalism
+3330,L2,outliers,fabricated,So many more outliers are added. It's not jsut a blue dot for Vietnam -- many dots in many colors deviate outwards.,not stated,Outliers are never mentioned,scatter,hard,journalism
+3330,L2,correlations,altered,The correlation is lost cuz it doesn't go yellows -> blue/greens -> reds ,model supplied,"""The countries with the lowest number of tests and cases appear to be in Africa. In general, the countries with the highest number of tests and cases appear to be in North America and Europe.""",scatter,hard,journalism
+3330,L2,point-wise comparisons,n/a,,,,scatter,hard,journalism
+3330,L3,complex trends,preserved,An overall trend of y=x is there,,,scatter,hard,journalism
+3330,L3,pattern synthesis,lost,The greens are supposed to be denser than the blues which are more spread out in the original. Africa also should be densest. No denseness info is preserved.,not stated,Never mentioend,scatter,hard,journalism
+3330,L3,exceptions,n/a,,,,scatter,hard,journalism
+3330,L4,domain-specific insights,,,,,scatter,hard,journalism
+3330,L4,current events,,,,,scatter,hard,journalism
+3330,L4,social and political context,,,,,scatter,hard,journalism
+3330,L4,explanations,,,,,scatter,hard,journalism

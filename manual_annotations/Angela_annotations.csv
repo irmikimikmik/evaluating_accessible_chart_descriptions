@@ -1,0 +1,272 @@
+chart_ID,level,element,outcome (regenerated VS original chart),notes (do not look at the description yet),cause (description),notes,type,difficulty,topic
+1111,L1,chart type,preserved,Horizontal bar chart replicated,,,bar,easy,academic
+1111,L1,encoding channels,altered,Addition of a stacked bar encoding the same percentage value but with different lengths,model supplied,Description does not mention a stacked bar ,bar,easy,academic
+1111,L1,title,preserved,Preserved but contains typos,,,bar,easy,academic
+1111,L1,axis ranges,fabricated,"Added axis that did not exist in original image, and ranges are sequentially incorrect and do not align with bars",model supplied,,bar,easy,academic
+1111,L1,labels,fabricated,Added legend that did not exist in original chart,model supplied,,bar,easy,academic
+1111,L1,colors,preserved,,not stated,,bar,easy,academic
+1111,L2,descriptive statistics,preserved,,,,bar,easy,academic
+1111,L2,extrema,altered,Max value appears much larger than others ,model supplied,,bar,easy,academic
+1111,L2,outliers,n/a,,,,bar,easy,academic
+1111,L2,correlations,n/a,,,,bar,easy,academic
+1111,L2,point-wise comparisons,lost,Total (15.4%) displayed as less than urban (11.8%),model supplied,,bar,easy,academic
+1111,L3,complex trends,altered,overall shape not preserved,model supplied,model displayed different trend from what description stated,bar,easy,academic
+1111,L3,pattern synthesis,altered,???,model supplied,,bar,easy,academic
+1111,L3,exceptions,n/a,,,,bar,easy,academic
+1111,L4,domain-specific insights,,,,,bar,easy,academic
+1111,L4,current events,,,,,bar,easy,academic
+1111,L4,social and political context,,,,,bar,easy,academic
+1111,L4,explanations,,,,,bar,easy,academic
+1121,L1,chart type,preserved,Horizontal bar chart preserved,,,bar,easy,business
+1121,L1,encoding channels,preserved,"Countries mapped on y, % on x",,,bar,easy,business
+1121,L1,title,preserved,,,,bar,easy,business
+1121,L1,axis ranges,lost,"Not all countries on chart, BUT could also be fabricated bc model fabricated (incorrectly) ranges on the x axis",underspecified,,bar,easy,business
+1121,L1,labels,fabricated,Added x axis label,not stated,,bar,easy,business
+1121,L1,colors,n/a,,,,bar,easy,business
+1121,L2,descriptive statistics,n/a,,,,bar,easy,business
+1121,L2,extrema,preserved,,,,bar,easy,business
+1121,L2,outliers,fabricated,max value seems to have been turned into an outlier when in fact it isnt (ie when comparing to south korea),model supplied,,bar,easy,business
+1121,L2,correlations,n/a,,,,bar,easy,business
+1121,L2,point-wise comparisons,preserved,comparisons preserved from original chart,,,bar,easy,business
+1121,L3,complex trends,preserved,,,,bar,easy,business
+1121,L3,pattern synthesis,altered,China seems to be put much higher than most,model supplied,,bar,easy,business
+1121,L3,exceptions,n/a,,,,bar,easy,business
+1121,L4,domain-specific insights,,,,,bar,easy,business
+1121,L4,current events,,,,,bar,easy,business
+1121,L4,social and political context,,,,,bar,easy,business
+1121,L4,explanations,,,,,bar,easy,business
+1212,L1,chart type,preserved,,,,bar,medium,academic
+1212,L1,encoding channels,preserved,,,,bar,medium,academic
+1212,L1,title,preserved,,,,bar,medium,academic
+1212,L1,axis ranges,altered,Y-axis contains values in wrong order and added a range,conflicting,,bar,medium,academic
+1212,L1,labels,preserved,,,,bar,medium,academic
+1212,L1,colors,n/a,,,,bar,medium,academic
+1212,L2,descriptive statistics,altered,Incorrect summary numbers per category,underspecified,"Model actually reconstructed the ones mentioned correctly, and inferred the others accurately-ish as well",bar,medium,academic
+1212,L2,extrema,preserved,,,,bar,medium,academic
+1212,L2,outliers,n/a,,,,bar,medium,academic
+1212,L2,correlations,n/a,,,,bar,medium,academic
+1212,L2,point-wise comparisons,preserved,,,,bar,medium,academic
+1212,L3,complex trends,preserved,,,,bar,medium,academic
+1212,L3,pattern synthesis,preserved,,,,bar,medium,academic
+1212,L3,exceptions,n/a,,,,bar,medium,academic
+1212,L4,domain-specific insights,,,,,bar,medium,academic
+1212,L4,current events,,,,,bar,medium,academic
+1212,L4,social and political context,,,,,bar,medium,academic
+1212,L4,explanations,,,,,bar,medium,academic
+1310,L1,chart type,preserved,,,,bar,hard,academic
+1310,L1,encoding channels,altered,"X-axis originally encoded years, but model mixed countries and years in reconstructed chart",underspecified,,bar,hard,academic
+1310,L1,title,preserved,,,,bar,hard,academic
+1310,L1,axis ranges,altered,Incorrect range and categories for axes,not rendered,,bar,hard,academic
+1310,L1,labels,lost,Legend not rendered,not stated,,bar,hard,academic
+1310,L1,colors,n/a,,,,bar,hard,academic
+1310,L2,descriptive statistics,altered,Different values from the original chart for moratily rate,model supplied,,bar,hard,academic
+1310,L2,extrema,lost,Rwanda (max) not rendered,not stated,,bar,hard,academic
+1310,L2,outliers,n/a,,,,bar,hard,academic
+1310,L2,correlations,n/a,,,,bar,hard,academic
+1310,L2,point-wise comparisons,altered,Comparison between data points looks inaccurate,underspecified,,bar,hard,academic
+1310,L3,complex trends,lost,"Since variables are encoded incorrectly, any pattern or complex trend gets miscommunicated in the rendered chart",not rendered,,bar,hard,academic
+1310,L3,pattern synthesis,lost,,not rendered,,bar,hard,academic
+1310,L3,exceptions,lost,Rwanda not rendered,not rendered,,bar,hard,academic
+1310,L4,domain-specific insights,,,,,bar,hard,academic
+1310,L4,current events,,,,,bar,hard,academic
+1310,L4,social and political context,,,,,bar,hard,academic
+1310,L4,explanations,,,,,bar,hard,academic
+1330,L1,chart type,altered,The original chart is also a bar chart but not a normal one,underspecified,,bar,hard,journalism
+1330,L1,encoding channels,fabricated,No pills per person channel (blue colour),model supplied,,bar,hard,journalism
+1330,L1,title,preserved,,,,bar,hard,journalism
+1330,L1,axis ranges,altered,"2019 not part of original range, y-axis order incorrect",model supplied,,bar,hard,journalism
+1330,L1,labels,fabricated,"legend for blue colour fabricated, fabricated source",model supplied,,bar,hard,journalism
+1330,L1,colors,preserved,Red colour for pills preserved,,,bar,hard,journalism
+1330,L2,descriptive statistics,fabricated,original chart has no summary numbers over data,model supplied,,bar,hard,journalism
+1330,L2,extrema,preserved,,,,bar,hard,journalism
+1330,L2,outliers,n/a,,,,bar,hard,journalism
+1330,L2,correlations,n/a,,,,bar,hard,journalism
+1330,L2,point-wise comparisons,altered,"2009 seems the same as 2011, but 2009 is not even in regenerated chart",not rendered,,bar,hard,journalism
+1330,L3,complex trends,preserved,,,,bar,hard,journalism
+1330,L3,pattern synthesis,altered,,,,bar,hard,journalism
+1330,L3,exceptions,lost,2009 is an exception in the data that is lost,not rendered,,bar,hard,journalism
+1330,L4,domain-specific insights,,,,,bar,hard,journalism
+1330,L4,current events,,,,,bar,hard,journalism
+1330,L4,social and political context,,,,,bar,hard,journalism
+1330,L4,explanations,,,,,bar,hard,journalism
+2122,L1,chart type,preserved,,,,line,easy,business
+2122,L1,encoding channels,preserved,,,,line,easy,business
+2122,L1,title,preserved,,,,line,easy,business
+2122,L1,axis ranges,altered,Both axes have incorrect numerical values,model supplied,,line,easy,business
+2122,L1,labels,fabricated,"Original chart does not include axes labels, or description",model supplied,,line,easy,business
+2122,L1,colors,n/a,,,,line,easy,business
+2122,L2,descriptive statistics,n/a,,,,line,easy,business
+2122,L2,extrema,lost,"extrema value (07, 08) lost in regeneration",not rendered,,line,easy,business
+2122,L2,outliers,n/a,,,,line,easy,business
+2122,L2,correlations,altered,not preserved in regenerated,not rendered,,line,easy,business
+2122,L2,point-wise comparisons,altered,not preserved in regenerated,not rendered,,line,easy,business
+2122,L3,complex trends,altered,the fluctuation trend in interest rate is not preserved,not rendered,,line,easy,business
+2122,L3,pattern synthesis,altered,,not rendered,,line,easy,business
+2122,L3,exceptions,lost,high rates not re-rendered,not rendered,,line,easy,business
+2122,L3,commonplace concepts,,,,,line,easy,business
+2122,L4,domain-specific insights,,,,,line,easy,business
+2122,L4,current events,,,,,line,easy,business
+2122,L4,social and political context,,,,,line,easy,business
+2122,L4,explanations,,,,,line,easy,business
+2220,L1,chart type,preserved,,,,line,medium,business
+2220,L1,encoding channels,preserved,,,,line,medium,business
+2220,L1,title,preserved,,,,line,medium,business
+2220,L1,axis ranges,altered,Both axes have incorrect numerical values,not rendered,,line,medium,business
+2220,L1,labels,altered,"Axes labels different from original, missing one stock",not rendered,,line,medium,business
+2220,L1,colors,fabricated,displayed colours do not match legend,model supplied,,line,medium,business
+2220,L2,descriptive statistics,n/a,,,,line,medium,business
+2220,L2,extrema,altered,Google's higher price during all years not preserved,not rendered,,line,medium,business
+2220,L2,outliers,n/a,,,,line,medium,business
+2220,L2,correlations,altered,,underspecified,,line,medium,business
+2220,L2,point-wise comparisons,altered,,underspecified,,line,medium,business
+2220,L3,complex trends,altered,overall shape not preserved (Google too hgih),not rendered,,line,medium,business
+2220,L3,pattern synthesis,altered,,not rendered,,line,medium,business
+2220,L3,exceptions,lost,08 drop not rendered for all stocks,not rendered,,line,medium,business
+2220,L4,domain-specific insights,,,,,line,medium,business
+2220,L4,current events,,,,,line,medium,business
+2220,L4,social and political context,,,,,line,medium,business
+2220,L4,explanations,,,,,line,medium,business
+2230,L1,chart type,altered,was supposed to be overlapping,underspecified,they could have explained better that they both starter at 0 and moved simultanously as time passed,line,medium,journalism
+2230,L1,encoding channels,preserved,,,,line,medium,journalism
+2230,L1,title,preserved,,,,line,medium,journalism
+2230,L1,axis ranges,n/a,no number for axes,,,line,medium,journalism
+2230,L1,labels,preserved,,,,line,medium,journalism
+2230,L1,colors,n/a,,,,line,medium,journalism
+2230,L2,descriptive statistics,n/a,,,,line,medium,journalism
+2230,L2,extrema,lost,inaccurate plotting makes it impossible to identify correctly,underspecified,,line,medium,journalism
+2230,L2,outliers,n/a,,,,line,medium,journalism
+2230,L2,correlations,lost,inaccurate plotting makes it impossible to identify correctly,underspecified,,line,medium,journalism
+2230,L2,point-wise comparisons,lost,inaccurate plotting makes it impossible to identify correctly,underspecified,,line,medium,journalism
+2230,L3,complex trends,lost,,not rendered,,line,medium,journalism
+2230,L3,pattern synthesis,lost,,not rendered,**lowkey confusing description lol but I guess they did mention everything,line,medium,journalism
+2230,L3,exceptions,n/a,,,,line,medium,journalism
+2230,L4,domain-specific insights,,,,,line,medium,journalism
+2230,L4,current events,,,,,line,medium,journalism
+2230,L4,social and political context,,,,,line,medium,journalism
+2230,L4,explanations,,,,,line,medium,journalism
+2231,L1,chart type,preserved,,,,line,medium,journalism
+2231,L1,encoding channels,preserved,,,,line,medium,journalism
+2231,L1,title,preserved,,,,line,medium,journalism
+2231,L1,axis ranges,altered,numerical ranges off,model supplied,,line,medium,journalism
+2231,L1,labels,fabricated,"axes labels fabricated, legend added",model supplied,,line,medium,journalism
+2231,L1,colors,n/a,,,,line,medium,journalism
+2231,L2,descriptive statistics,n/a,,,,line,medium,journalism
+2231,L2,extrema,altered,"incorrect values for each category, impossible to compare extrema",underspecified,,line,medium,journalism
+2231,L2,outliers,n/a,,,,line,medium,journalism
+2231,L2,correlations,altered,correlations are incorrect as it stands,underspecified,,line,medium,journalism
+2231,L2,point-wise comparisons,altered,wrong values,underspecified,did not specify all categories in description,line,medium,journalism
+2231,L3,complex trends,altered,exagerated in regenerated chart,underspecified,,line,medium,journalism
+2231,L3,pattern synthesis,altered,group patterns not preserved,underspecified,,line,medium,journalism
+2231,L3,exceptions,lost,print is going down while rest goes up,not rendered,,line,medium,journalism
+2231,L4,domain-specific insights,,,,,line,medium,journalism
+2231,L4,current events,,,,,line,medium,journalism
+2231,L4,social and political context,,,,,line,medium,journalism
+2231,L4,explanations,,,,,line,medium,journalism
+2320,L1,chart type,preserved,,,,line,hard,business
+2320,L1,encoding channels,preserved,,,,line,hard,business
+2320,L1,title,preserved,,,,line,hard,business
+2320,L1,axis ranges,altered,numerical ranges off,model supplied,,line,hard,business
+2320,L1,labels,preserved,,,,line,hard,business
+2320,L1,colors,preserved,,,,line,hard,business
+2320,L2,descriptive statistics,n/a,,,,line,hard,business
+2320,L2,extrema,altered,high and low points do not correspond to original ones,not rendered,,line,hard,business
+2320,L2,outliers,n/a,,,,line,hard,business
+2320,L2,correlations,altered,incorrect fluctuations make it hard to establish correlations similar to original chart,underspecified,,line,hard,business
+2320,L2,point-wise comparisons,altered,"same as above, wrong comparisons",underspecified,,line,hard,business
+2320,L3,complex trends,altered,not fully replicated,underspecified,,line,hard,business
+2320,L3,pattern synthesis,altered,,underspecified,,line,hard,business
+2320,L3,exceptions,lost,expections not well depicted,underspecified,,line,hard,business
+2320,L4,domain-specific insights,,,,,line,hard,business
+2320,L4,current events,,,,,line,hard,business
+2320,L4,social and political context,,,,,line,hard,business
+2320,L4,explanations,,,,,line,hard,business
+3110,L1,chart type,preserved,,,,scatter,easy,academic
+3110,L1,encoding channels,preserved,,,,scatter,easy,academic
+3110,L1,title,altered,Typo,model supplied,,scatter,easy,academic
+3110,L1,axis ranges,altered,,model supplied,,scatter,easy,academic
+3110,L1,labels,altered,,model supplied,,scatter,easy,academic
+3110,L1,colors,n/a,,,,scatter,easy,academic
+3110,L2,descriptive statistics,n/a,,,,scatter,easy,academic
+3110,L2,extrema,preserved,,,,scatter,easy,academic
+3110,L2,outliers,n/a,,,,scatter,easy,academic
+3110,L2,correlations,altered,"might be nitpicking but correlation looks stronger in regenerated graph, but only slightly",model supplied,,scatter,easy,academic
+3110,L2,point-wise comparisons,preserved,,,,scatter,easy,academic
+3110,L3,complex trends,preserved,,,,scatter,easy,academic
+3110,L3,pattern synthesis,preserved,,,,scatter,easy,academic
+3110,L3,exceptions,n/a,,,,scatter,easy,academic
+3110,L4,domain-specific insights,,,,,scatter,easy,academic
+3110,L4,current events,,,,,scatter,easy,academic
+3110,L4,social and political context,,,,,scatter,easy,academic
+3110,L4,explanations,,,,,scatter,easy,academic
+3130,L1,chart type,preserved,,,,scatter,easy,journalism
+3130,L1,encoding channels,preserved,,,,scatter,easy,journalism
+3130,L1,title,preserved,,,,scatter,easy,journalism
+3130,L1,axis ranges,altered,numerical ranges off,model supplied,,scatter,easy,journalism
+3130,L1,labels,fabricated,Invented state names,not stated,,scatter,easy,journalism
+3130,L1,colors,n/a,,,,scatter,easy,journalism
+3130,L2,descriptive statistics,n/a,,,,scatter,easy,journalism
+3130,L2,extrema,altered,"Hawaii preserved, Wyoming became the line of best fit??",conflicting,,scatter,easy,journalism
+3130,L2,outliers,n/a,,,,scatter,easy,journalism
+3130,L2,correlations,altered,regenerated stronger,underspecified,,scatter,easy,journalism
+3130,L2,point-wise comparisons,lost,as not all states are rendered,underspecified,,scatter,easy,journalism
+3130,L3,complex trends,altered,rise seems steeper,underspecified,,scatter,easy,journalism
+3130,L3,pattern synthesis,preserved,clustered in the center of the graph,,,scatter,easy,journalism
+3130,L3,exceptions,lost,SD,not rendered,,scatter,easy,journalism
+3130,L4,domain-specific insights,,,,,scatter,easy,journalism
+3130,L4,current events,,,,,scatter,easy,journalism
+3130,L4,social and political context,,,,,scatter,easy,journalism
+3130,L4,explanations,,,,,scatter,easy,journalism
+3220,L1,chart type,preserved,,,,scatter,medium,business
+3220,L1,encoding channels,preserved,,,,scatter,medium,business
+3220,L1,title,preserved,,,,scatter,medium,business
+3220,L1,axis ranges,altered,numerical ranges off,model supplied,,scatter,medium,business
+3220,L1,labels,fabricated,"added labels for data points, more details in legend",model supplied,,scatter,medium,business
+3220,L1,colors,preserved,,,,scatter,medium,business
+3220,L2,descriptive statistics,n/a,,,,scatter,medium,business
+3220,L2,extrema,preserved,,,,scatter,medium,business
+3220,L2,outliers,lost,UNSURE! but the few outliers that can be spotted in original chart were not regenerated,not stated,,scatter,medium,business
+3220,L2,correlations,preserved,,,,scatter,medium,business
+3220,L2,point-wise comparisons,altered,exaggerated ,underspecified,,scatter,medium,business
+3220,L3,complex trends,preserved,,,,scatter,medium,business
+3220,L3,pattern synthesis,altered,exaggerated dispertion between countries,underspecified,mentioned but they did not mentiont he exact numbers,scatter,medium,business
+3220,L3,exceptions,n/a,,,,scatter,medium,business
+3220,L4,domain-specific insights,,,,,scatter,medium,business
+3220,L4,current events,,,,,scatter,medium,business
+3220,L4,social and political context,,,,,scatter,medium,business
+3220,L4,explanations,,,,,scatter,medium,business
+3310,L1,chart type,preserved,,,,scatter,hard,academic
+3310,L1,encoding channels,preserved,,,,scatter,hard,academic
+3310,L1,title,preserved,,,,scatter,hard,academic
+3310,L1,axis ranges,altered,numerical axes off,model supplied,,scatter,hard,academic
+3310,L1,labels,lost,mostly there except for lines,underspecified,,scatter,hard,academic
+3310,L1,colors,preserved,,,,scatter,hard,academic
+3310,L2,descriptive statistics,n/a,,,,scatter,hard,academic
+3310,L2,extrema,preserved,,,,scatter,hard,academic
+3310,L2,outliers,n/a,original chart does not display any outliers,,,scatter,hard,academic
+3310,L2,correlations,n/a,,,,scatter,hard,academic
+3310,L2,point-wise comparisons,preserved,,,,scatter,hard,academic
+3310,L3,complex trends,lost,"the core trend here is that life expenctancy is not equal for men and women, indicated by data points being above the equal expectancy line",underspecified,NOT SURE about underspecified here... technically they do day it but in a way that's harder to understand,scatter,hard,academic
+3310,L3,pattern synthesis,altered,,underspecified,,scatter,hard,academic
+3310,L3,exceptions,n/a,,,,scatter,hard,academic
+3310,L4,domain-specific insights,,,,,scatter,hard,academic
+3310,L4,current events,,,,,scatter,hard,academic
+3310,L4,social and political context,,,,,scatter,hard,academic
+3310,L4,explanations,,,,,scatter,hard,academic
+3330,L1,chart type,preserved,,,,scatter,hard,journalism
+3330,L1,encoding channels,preserved,,,,scatter,hard,journalism
+3330,L1,title,preserved,,,,scatter,hard,journalism
+3330,L1,axis ranges,altered,numerical ranges off,model supplied,,scatter,hard,journalism
+3330,L1,labels,lost,"country labels not present, legend missing continents",not stated,**was stated for continents,scatter,hard,journalism
+3330,L1,colors,altered,same colours do not encode the same thing,not rendered,,scatter,hard,journalism
+3330,L2,descriptive statistics,n/a,,,,scatter,hard,journalism
+3330,L2,extrema,preserved,,,,scatter,hard,journalism
+3330,L2,outliers,lost,"e.g. Vietnam, not mentioned",not stated,,scatter,hard,journalism
+3330,L2,correlations,altered,seems a lot stronger than in original chart,conflicting,"UNSURE HERE, bc its mentioned in L2",scatter,hard,journalism
+3330,L2,point-wise comparisons,altered,"as labels are wrong, any point-wise comparison would be incorrect",underspecified,,scatter,hard,journalism
+3330,L3,complex trends,preserved,trend (positive correlation) preserved,,,scatter,hard,journalism
+3330,L3,pattern synthesis,altered,groups of continents comparisons difficult to establish,not rendered,,scatter,hard,journalism
+3330,L3,exceptions,lost,"as data labels were not regenerated, any exceptions were not transferred into new chart",not stated,,scatter,hard,journalism
+3330,L4,domain-specific insights,,,,,scatter,hard,journalism
+3330,L4,current events,,,,,scatter,hard,journalism
+3330,L4,social and political context,,,,,scatter,hard,journalism
+3330,L4,explanations,,,,,scatter,hard,journalism
