@@ -1,6 +1,7 @@
 """3. Error analysis: cause of every altered / lost / fabricated element, adjudicated consensus."""
 from config import ISSUE_CAUSES, CAUSE_COLORS, CAUSE_GROUP, LEVELS, BLV_DIR
 import pandas as pd
+from build_charts import final_attempts
 from common import consensus, groupings, stacked, md_table, show
 
 TITLES = {"by_level": "Error causes per level", "by_element": "Error causes per element",
@@ -66,3 +67,24 @@ def preferred_vs_other_levels():
     mix = d[keep & at].level.value_counts()
     show(f"Left out (readers preferred L4, not annotated): {', '.join(skipped)}. "
          f"Preferred-level errors by level: {', '.join(f'{l} {mix.get(l, 0)}' for l in LEVELS)}.")
+
+
+def by_text_modality():
+    """Error causes for charts whose final attempt allowed TEXT output vs image only."""
+    info = final_attempts()
+    _, d = errors()
+    allowed = d.chart_ID.map(info.text_allowed).astype(bool)
+    rows = [(f"{label}  ({x.chart_ID.nunique()} charts)", x)
+            for label, x in [("image only", d[~allowed]), ("text allowed", d[allowed])]]
+    colors = {c: CAUSE_COLORS[c] for c in ISSUE_CAUSES}
+    t = stacked([("", rows)], "cause", colors, {"conflicting", "model supplied"}, "Error causes: was text output allowed?", NOTE)
+    desc = t[[c for c in ISSUE_CAUSES if CAUSE_GROUP[c] == "description"]].sum(axis=1)
+    t.insert(3, "% description", (desc / t.n).map("{:.0%}".format))
+    show(md_table(t.drop(columns="panel")))
+    per = []
+    for c, r in info[info.text_allowed.astype(bool)].iterrows():
+        x = d[d.chart_ID == c]
+        per.append({"chart": c, "retries": r.retries, "text actually returned": "yes" if r.text_returned else "no",
+                    "errors": len(x), "from description": int((x.cause_group == "description").sum()),
+                    "from model": int((x.cause_group == "model").sum())})
+    show(md_table(pd.DataFrame(per)))

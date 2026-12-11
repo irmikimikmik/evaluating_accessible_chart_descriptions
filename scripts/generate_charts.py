@@ -3,6 +3,12 @@
 Each call is a single stateless request containing only the prompt below:
 no system prompt, no chat history, no project context.
 
+Study setting: all four levels concatenated (the default), temperature 1.0.
+A run makes up to 3 attempts per chart (--max-attempts). The first 3 attempts
+of a chart are image-only; from the 4th on, text output is also allowed so the
+model can explain why it returns no image. Re-running the script continues the
+same log until an image comes back.
+
 Usage:
     export GEMINI_API_KEY=...
     python scripts/generate_charts.py --dry-run
