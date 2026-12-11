@@ -1,6 +1,6 @@
 # Analysis notebooks
 
-Notebooks 01–03 analyse Lundgard & Satyanarayan's blind-reader rank-choice data (`dataset/Lundgard_Satyanarayan`). Notebook 04 compares original and regenerated charts by eye, and 05–07 analyse our annotations of them.
+The study asks how faithfully a chart can be regenerated from a description covering all semantic levels (RQ1), and whether the content blind readers ranked most useful (L2 and L3) is preserved (RQ2). Notebooks 01–03 analyse Lundgard & Satyanarayan's blind-reader rank-choice data (`dataset/Lundgard_Satyanarayan`) as groundwork. Notebook 04 compares original and regenerated charts by eye, and 05–07 analyse our annotations of them.
 
 | Notebook | Question |
 |---|---|
