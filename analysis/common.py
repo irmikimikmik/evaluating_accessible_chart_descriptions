@@ -1,4 +1,5 @@
 """Shared helpers: consensus table with chart info, chart-level bootstrap, tables and figures."""
+import warnings
 import matplotlib
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
@@ -115,5 +116,7 @@ class ChartBootstrap:
             bp, bk = stats(np.einsum("bc,cij->bij", self.W, cms))
         out = {"n": int(cms.sum()), "pct": float(pct), "kappa": float(kappa)}
         out["pct_lo"], out["pct_hi"] = np.nanpercentile(bp, [2.5, 97.5])
-        out["kappa_lo"], out["kappa_hi"] = np.nanpercentile(bk, [2.5, 97.5])
+        with warnings.catch_warnings():  # kappa is undefined if every resample has one label
+            warnings.simplefilter("ignore", RuntimeWarning)
+            out["kappa_lo"], out["kappa_hi"] = np.nanpercentile(bk, [2.5, 97.5])
         return out

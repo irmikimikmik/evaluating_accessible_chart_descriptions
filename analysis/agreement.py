@@ -61,13 +61,18 @@ def per_level():
     show(md_table(pd.DataFrame([row(*x) for x in items])))
 
 
-def per_element():
+def per_element(charts=None):
+    """charts: list of chart IDs to restrict to; default all."""
     p, bs = paired()
+    if charts:
+        p = p[p.chart_ID.isin(charts)]
+        bs = ChartBootstrap(sorted(p.chart_ID.unique()))
+    n = p.chart_ID.nunique()
     items, rows = [], []
     for l in LEVELS:
         rs = [(e, bs.run(d.chart_ID, d.oi, d.oa)) for e in ELEMENTS[l] for d in [p[p.element == e]]]
         rs.sort(key=lambda x: -x[1]["pct"])
         items += [(l, None)] + rs
         rows += [{"level": l, "element": e, "% agree": f"{r['pct']:.0%}"} for e, r in rs]
-    dots(items, "pct", "Outcome agreement per element", "% of 15 charts with the same label (line = 95% CI)")
+    dots(items, "pct", "Outcome agreement per element" + (f" ({', '.join(charts)})" if charts else ""), f"% of {n} charts with the same label (line = 95% CI)")
     show(md_table(pd.DataFrame(rows)))
